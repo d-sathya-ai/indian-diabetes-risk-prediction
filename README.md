@@ -24,3 +24,5 @@ python src/train_model.py
 - `src/generate_data.py` - reproducible dataset generator
 - `src/train_model.py` - preprocessing, Logistic Regression training and evaluation
 - `models/` - trained model and held-out test metrics
+
+APP URL https://indian-diabetes-risk-prediction.streamlit.app/
