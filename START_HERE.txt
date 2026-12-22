@@ -1,0 +1,8 @@
+1. Open this folder in VS Code.
+2. Open terminal in this folder.
+3. Run: python -m venv venv
+4. Run: venv\Scripts\Activate.ps1
+5. Run: pip install -r requirements.txt
+6. Run: streamlit run app.py
+
+The included dataset is synthetic and not real patient data. See README.md.
